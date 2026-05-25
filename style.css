@@ -1,0 +1,230 @@
+/* Reset général : enlève marges et paddings par défaut */
+*{
+  box-sizing:border-box; /* inclut padding et border dans la taille */
+  margin:0; /* supprime marges */
+  padding:0 /* supprime padding */
+}
+
+/* Style global de la page */
+body{
+  font-family:Arial,Helvetica,sans-serif; /* police */
+  color:#123; /* couleur du texte */
+  background:#fff; /* fond blanc */
+  line-height:1.5 /* espacement entre lignes */
+}
+
+/* Liens sans soulignement */
+a{text-decoration:none}
+
+/* Images adaptatives */
+img{max-width:100%;display:block}
+
+/* Bouton général */
+.btn{display:inline-block;padding:14px 34px;font-weight:700;border:none;cursor:pointer}
+
+/* Bouton jaune */
+.btn-yellow{background:#f5d02f;color:#103}
+
+/* Effet hover bouton */
+.btn-yellow:hover{opacity:.92}
+
+/* Barre de navigation */
+.navbar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:24px 40px;color:#fff}
+
+/* Logo */
+.logo{display:flex;align-items:flex-start;gap:10px;font-weight:700;letter-spacing:1px}
+
+/* Petit triangle du logo */
+.logo .triangle{color:#f5d02f;font-size:18px;line-height:1;margin-top:3px}
+
+/* Liens navigation */
+.nav-links{display:flex;gap:28px;align-items:center;position:relative}
+
+/* Style liens et bouton dropdown */
+.nav-links a,.dropbtn{color:#fff;font-weight:700;background:none;border:none;font-size:1rem;cursor:pointer}
+
+/* Dropdown container */
+.dropdown{position:relative}
+
+/* Contenu dropdown caché */
+.dropdown-content{display:none;position:absolute;top:32px;left:0;background:#0e4e52;min-width:170px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+
+/* Liens dans dropdown */
+.dropdown-content a{display:block;padding:12px 14px;color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+
+/* Affiche dropdown au hover */
+.dropdown:hover .dropdown-content{display:block}
+
+/* Section hero (image principale) */
+.hero{min-height:100vh;background:url('front2.jpg') center/cover no-repeat;position:relative;color:#fff}
+
+/* Overlay sombre */
+.hero::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.22)}
+
+/* Contenu hero centré */
+.hero-content{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 20px 40px}
+
+/* Titre principal */
+.hero h1{font-size:clamp(2.8rem,6vw,5.6rem);font-style:italic;line-height:.95;text-shadow:0 4px 12px rgba(0,0,0,.35)}
+
+/* Texte hero */
+.hero p{margin-top:16px;max-width:720px;font-size:1.1rem}
+
+/* Section en 2 colonnes */
+.split-section{display:grid;grid-template-columns:1fr 1fr}
+
+/* Texte de la section split */
+.split-text{padding:90px 70px;color:#fff;display:flex;flex-direction:column;justify-content:center;min-height:460px}
+
+/* Fond teal */
+.teal-light{background:#10b7b8}
+
+/* Titre split */
+.split-text h2{font-size:clamp(2rem,4vw,3.5rem);font-style:italic;line-height:1.05;margin-bottom:22px}
+
+/* Partie jaune du titre */
+.split-text h2 span{color:#f5d02f}
+
+/* Texte split */
+.split-text p{max-width:440px;margin-bottom:14px;font-size:1.05rem}
+
+/* Grille images */
+.grid-images{display:grid;grid-template-rows:1fr 1fr}
+
+/* Carte image */
+.img-card{min-height:230px;background-size:cover;background-position:center}
+
+/* Images */
+.img1{background-image:url('front1.jpg')}
+.img2{background-image:url('front.jpg')}
+
+/* Images villes */
+.sousse1 {background-image: url('sousse1.jpg');}
+.sousse2 {background-image: url('sousse2.jpg');}
+.mahdia1 {background-image: url('mahdia1.jpg');}
+.mahdia2 {background-image: url('mahdia2.jpg');}
+.djerba1 {background-image: url('djerba1.jpg');}
+.djerba2 {background-image: url('djerba2.jpg');}
+.Tunis1 {background-image: url('Tunis1.jpg');}
+.Tunis2 {background-image: url('Tunis2.jpg');}
+.Tozeur1 {background-image: url('Tozeur1.webp');}
+.Tozeur2 {background-image: url('Tozeur2.jpg');}
+.Hammamet1{background-image: url('Hammamet1.jpg');}
+.Hammamet2{background-image: url('Hammamet2.jpg');}
+
+/* Image avec overlay */
+.feature-image{position:relative;min-height:460px;background-size:cover;background-position:center}
+
+/* Carte centrale blanche */
+.overlay-card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;border:5px solid #f5d02f;padding:26px 30px;max-width:260px;text-align:center;color:#124;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+
+/* Image hotel */
+.hotel-thumb{height:220px;background-size:cover;background-position:center}
+
+/* Section réservation */
+.booking-section{padding:60px 20px;background:#f4f4f4;display:flex;justify-content:center}
+
+/* Formulaire réservation */
+.booking-form{background:#fff;padding:30px;border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,.1);width:min(100%,520px);display:flex;flex-direction:column;gap:14px}
+
+/* Titre formulaire */
+.booking-form h2{text-align:center;margin-bottom:6px;color:#0e4e52}
+
+/* Inputs formulaire */
+.booking-form input,.booking-form select,.booking-form textarea{padding:14px;border:1px solid #ccc;border-radius:4px;font-size:1rem}
+
+/* Footer */
+.footer{background:#f5d02f;color:#113;padding:26px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;font-weight:700}
+
+/* Header pages */
+.page-header{background:#10b7b8;color:#fff;padding:70px 20px;text-align:center}
+
+/* Titre header */
+.page-header h1{font-size:clamp(2.2rem,5vw,4rem);font-style:italic;margin-bottom:12px}
+
+/* Texte header */
+.page-header p{max-width:760px;margin:0 auto}
+
+/* Section détails */
+.details-section{padding:60px 20px;background:#fff}
+
+/* Grille détails */
+.details-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+
+/* Carte détail */
+.detail-card{background:#0e4e52;color:#fff;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+
+/* Image détail */
+.detail-img{height:240px;background-size:cover;background-position:center}
+
+/* Contenu détail */
+.detail-body{padding:22px}
+
+/* Titre détail */
+.detail-body h3{color:#f5d02f;margin-bottom:10px}
+
+/* Texte détail */
+.detail-body p{margin-bottom:14px}
+
+/* Hero détail */
+.detail-hero{min-height:60vh;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end}
+
+/* Overlay détail */
+.detail-hero::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.25)}
+
+/* Contenu hero détail */
+.detail-hero-content{position:relative;z-index:1;color:#fff;padding:40px;max-width:700px}
+
+/* Titre hero détail */
+.detail-hero-content h1{font-size:clamp(2.4rem,5vw,4.8rem);font-style:italic;line-height:1;margin-bottom:12px}
+
+/* Boite info */
+.info-box{background:#10b7b8;color:#fff;padding:30px 40px}
+
+/* Titre info */
+.info-box h2{font-size:2rem;font-style:italic;margin-bottom:10px}
+
+/* Liste info */
+.info-list{margin-top:12px;line-height:1.9,  width: 100%;
+    width: 400px;        /* très large */
+    min-height: 250px;   /* plus grande hauteur */
+    padding: 20px;
+    font-size: 18px;     /* texte plus visible */
+    line-height: 1.8;}
+
+/* About box */
+.about-box{max-width:900px;margin:40px auto;background:#0e4e52;color:#fff;padding:30px;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+
+/* Titre about */
+.about-box h2{color:#f5d02f;font-style:italic;margin-bottom:12px}
+
+/* Texte about */
+.about-box p{margin-bottom:12px}
+
+/* Lien about */
+.about-box a{color:#f5d02f;font-weight:700}
+
+/* Barre filtre */
+.filter-bar{background:#0e4e52;color:#fff;padding:18px 20px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;align-items:center}
+
+/* Select filtre */
+.filter-bar select{padding:12px 14px;border:none;border-radius:4px;min-width:180px}
+
+/* Classe cachée */
+.hidden{display:none !important}
+
+/* Responsive tablette */
+@media (max-width:1000px){
+.split-section,.packages-section,.hotel-grid,.details-grid,.footer{grid-template-columns:1fr}
+.split-text{padding:60px 24px;min-height:auto}
+.grid-images{grid-template-rows:260px 260px}
+.feature-image,.hotel-thumb{min-height:280px}
+}
+
+/* Responsive mobile */
+@media (max-width:700px){
+.navbar{padding:18px 16px;flex-direction:column;gap:12px}
+.nav-links{gap:14px;flex-wrap:wrap;justify-content:center}
+.hero h1{font-size:clamp(2.2rem,10vw,4.5rem)}
+.booking-form,.detail-hero-content{padding:24px}
+}
